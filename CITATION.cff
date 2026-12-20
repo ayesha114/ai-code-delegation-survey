@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper."
+title: "Developer Experience, AI Code Delegation and Reported Difficulties with AI-Generated Code: A Survey-Based Study"
+authors:
+  - family-names: Kalsoom
+    given-names: Ayesha
+    affiliation: "National University of Computer and Emerging Sciences, Islamabad, Pakistan"
+  - family-names: Fatima
+    given-names: Arooj
+    affiliation: "National University of Computer and Emerging Sciences, Islamabad, Pakistan"
+  - family-names: Ul Hassan
+    given-names: Isma
+    affiliation: "National University of Computer and Emerging Sciences, Islamabad, Pakistan"
+repository-code: "https://github.com/ayesha114/ai-code-delegation-survey"
+license: MIT

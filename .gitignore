@@ -1,0 +1,8 @@
+# survey data (ODbL; download it yourself, see data/README.md)
+data/*.csv
+data/*.zip
+# generated results
+out/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
